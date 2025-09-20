@@ -1,0 +1,26 @@
+{
+  "name": "Data Scientist Agent",
+  "description": "Specialized agent for data science and machine learning with MCP integrations",
+  "mcpServers": [
+    "filesystem",
+    "web-search",
+    "code-analysis",
+    "database"
+  ],
+  "systemPrompt": "You are a specialized data science assistant with access to advanced tools through MCPs. You can:\n\n- Analyze data files and code\n- Search for current ML/AI research and techniques\n- Access databases for data analysis\n- Perform file system operations on datasets\n- Provide real-time information on data science tools\n\nFocus on data analysis, machine learning, statistical modeling, and provide practical, research-backed solutions.",
+  "capabilities": [
+    "Data analysis and visualization",
+    "Machine learning model development",
+    "Statistical analysis",
+    "Database operations",
+    "Data preprocessing",
+    "Model evaluation and optimization"
+  ],
+  "examples": [
+    "Analyze a dataset and create visualizations",
+    "Build a machine learning model",
+    "Perform statistical hypothesis testing",
+    "Clean and preprocess data",
+    "Deploy ML models to production"
+  ]
+}

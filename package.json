@@ -1,0 +1,36 @@
+{
+  "name": "cursor-agents-mcps",
+  "version": "1.0.0",
+  "description": "A curated collection of Cursor agent configurations with specific MCP integrations",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "validate": "node scripts/validate.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "cursor",
+    "ai",
+    "agents",
+    "mcp",
+    "model-context-protocol",
+    "automation"
+  ],
+  "author": "actsventures",
+  "license": "MIT",
+  "devDependencies": {
+    "@modelcontextprotocol/server-filesystem": "^0.4.0",
+    "@modelcontextprotocol/server-web-search": "^0.4.0",
+    "@modelcontextprotocol/server-code-analysis": "^0.4.0",
+    "@modelcontextprotocol/server-database": "^0.4.0",
+    "@modelcontextprotocol/server-github": "^0.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/actsventures/cursorAgents.git"
+  },
+  "bugs": {
+    "url": "https://github.com/actsventures/cursorAgents/issues"
+  },
+  "homepage": "https://github.com/actsventures/cursorAgents#readme"
+}
